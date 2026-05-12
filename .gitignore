@@ -1,0 +1,17 @@
+# API 키 / 캐시 — 절대 깃에 올리지 말 것
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
